@@ -1,0 +1,21 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev:server": "nodemon server/src/index.js",
+    "dev:client": "cd client && vite",
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "seed": "node server/src/db/seed.js",
+    "reset:db": "node server/src/db/seed.js --reset"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.10",
+    "vite": "^7.1.7"
+  }
+}
